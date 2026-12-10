@@ -3,6 +3,8 @@ package com.coldchain.storage.platform.u202317338.shared.infrastructure.persiste
 import org.hibernate.boot.model.naming.Identifier;
 import org.hibernate.boot.model.naming.PhysicalNamingStrategy;
 import org.hibernate.engine.jdbc.env.spi.JdbcEnvironment;
+
+
 import static io.github.encryptorcode.pluralize.Pluralize.pluralize;
 
 /**
