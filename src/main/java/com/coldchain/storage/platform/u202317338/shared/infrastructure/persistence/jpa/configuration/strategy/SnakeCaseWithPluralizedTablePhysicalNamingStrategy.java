@@ -41,7 +41,7 @@ public class SnakeCaseWithPluralizedTablePhysicalNamingStrategy implements Physi
     }
 
     /**
-     * Convert identifier to snake case
+     * Convert identifier to snake case
      * @param identifier Identifier
      * @return Identifier
      */
