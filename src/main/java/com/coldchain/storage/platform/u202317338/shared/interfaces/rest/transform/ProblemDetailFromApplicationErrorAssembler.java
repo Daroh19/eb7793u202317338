@@ -1,6 +1,7 @@
 package com.coldchain.storage.platform.u202317338.shared.interfaces.rest.transform;
 
-import com.acme.center.platform.shared.application.result.ApplicationError;
+import com.coldchain.storage.platform.u202317338.shared.application.result.ApplicationError;
+import com.coldchain.storage.platform.u202317338.shared.application.result.ApplicationError;
 import org.jspecify.annotations.NullMarked;
 import org.jspecify.annotations.Nullable;
 import org.springframework.context.i18n.LocaleContextHolder;
@@ -166,4 +167,6 @@ public final class ProblemDetailFromApplicationErrorAssembler {
             default -> HttpStatus.INTERNAL_SERVER_ERROR;
         };
     }
+
+
 }

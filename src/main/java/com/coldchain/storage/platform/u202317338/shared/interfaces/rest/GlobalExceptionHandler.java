@@ -1,7 +1,7 @@
 package com.coldchain.storage.platform.u202317338.shared.interfaces.rest;
 
-import com.acme.center.platform.shared.application.result.ApplicationError;
-import com.acme.center.platform.shared.interfaces.rest.transform.ProblemDetailFromApplicationErrorAssembler;
+import com.coldchain.storage.platform.u202317338.shared.application.result.ApplicationError;
+import com.coldchain.storage.platform.u202317338.shared.interfaces.rest.transform.ProblemDetailFromApplicationErrorAssembler;
 import org.jspecify.annotations.NullMarked;
 import org.springframework.context.i18n.LocaleContextHolder;
 import org.springframework.http.HttpStatus;
@@ -90,7 +90,7 @@ public class GlobalExceptionHandler {
      */
     @ExceptionHandler(RuntimeException.class)
     public ResponseEntity<ProblemDetail> handleRuntimeException(RuntimeException ex) {
-        var applicationError = ApplicationError.unexpected(
+        ApplicationError applicationError = ApplicationError.unexpected(
                 resolveMessageOrDefault("error.unexpected.context", "global-exception-handler"),
                 ex.getMessage() != null ? ex.getMessage() : "An unexpected error occurred"
         );
